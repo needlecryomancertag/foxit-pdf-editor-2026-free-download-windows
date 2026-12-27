@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Foxit PDF Editor 2026 logo" width="96"></p>
 <h1 align="center">Foxit PDF Editor 2026</h1>
 <p align="center">Windows PDF editor that changes the text, images and layout of a PDF directly, with forms, OCR, redaction and electronic signatures in the same window</p>
+<p align="center"><b>Foxit PDF Editor 2026 2026.2 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -115,6 +116,14 @@ It summarises an open document, answers questions about its content, pulls out k
 Yes. Draw, type or upload a signature and place it on the page, or send the file for signature through the cloud workspace with status tracking. Digital certificate signing is also available for documents that need it.
 
 </details>
+
+<details>
+<summary>Where can I download Foxit PDF Editor 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Foxit PDF Editor 2026 2026.2 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: foxit pdf editor 2026 free download, foxit pdf editor 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
