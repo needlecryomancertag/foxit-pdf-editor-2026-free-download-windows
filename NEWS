@@ -1,5 +1,5 @@
-Changes in this build
+== 2026.2 (2026-12-26) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- fixed audio sync drift
+- fixed HiDPI scaling
+- updated translations
