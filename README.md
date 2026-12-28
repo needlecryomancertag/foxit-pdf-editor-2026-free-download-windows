@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_foxit-pdf-editor-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Foxit PDF Editor 2026 is the current Windows release of Foxit's PDF editor, version 2026.2. The desktop app opens a PDF the way a word processor opens a document: paragraphs, images, tables and page layout are edited in place, fonts are matched or substituted, and elements can be reflowed to add or remove a sentence without redrawing the page. The same window holds annotation and review tools, form filling and form creation, OCR for scanned pages, redaction, document comparison, bookmarks, headers, footers and watermarks.
@@ -27,7 +27,7 @@ The 2026 build carries Foxit's AI Assistant for summarising a long document, ans
 ![Foxit AI Assistant panel summarising an open meeting report PDF](screenshots/foxit-pdf-editor-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_foxit-pdf-editor-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -133,7 +133,7 @@ Use the download button on this page — it opens the Foxit PDF Editor 2026 2026
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_foxit-pdf-editor-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
