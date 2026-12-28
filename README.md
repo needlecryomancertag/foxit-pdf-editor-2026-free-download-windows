@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Foxit PDF Editor 2026 logo" width="96"></p>
 <h1 align="center">Foxit PDF Editor 2026</h1>
 <p align="center">Windows PDF editor that changes the text, images and layout of a PDF directly, with forms, OCR, redaction and electronic signatures in the same window</p>
-<p align="center"><b>Foxit PDF Editor 2026 2026.2 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Foxit PDF Editor 2026 2026.2 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-2026.2-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,35 +20,36 @@ The 2026 build carries Foxit's AI Assistant for summarising a long document, ans
 
 ## Screenshots
 
-![Foxit PDF Editor 2026 editing a sample agreement document in the main window](screenshots/foxit_pdf_editor_document.png)
+![Foxit PDF Editor 2026 editing a sample agreement document in the main window](screenshots/foxit-pdf-editor-2026-3.png)
 
-![Foxit PDF Editor 2026 document management window with the shared file list and storage figures](screenshots/foxit_document_management.png)
+![Foxit PDF Editor 2026 document management window with the shared file list and storage figures](screenshots/foxit-pdf-editor-2026-2.png)
 
-![Foxit AI Assistant panel summarising an open meeting report PDF](screenshots/foxit_ai_assistant.png)
+![Foxit AI Assistant panel summarising an open meeting report PDF](screenshots/foxit-pdf-editor-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Edit page content directly:** Text, images, vector shapes, tables and page objects are edited in place with paragraph reflow, font matching, alignment and object properties, without converting the file to Word first.
-
 - **Forms and fillable fields:** Fill existing PDF forms, and create text fields, checkboxes, radio buttons, dropdowns, buttons and signature fields with a drag and drop designer.
-
 - **OCR for scans:** Recognise text in scanned pages and add a searchable text layer, keeping the original image as it is and supporting multiple languages.
-
 - **Redaction and security:** Permanently remove sensitive text and areas with redaction marks, and protect a document with passwords, permissions, certificates and digital signatures.
-
 - **Electronic signatures:** Draw, type or upload a signature, place it on the page, and request signatures from others with tracked status in the desktop app and the cloud workspace.
-
 - **Compress and compare:** Shrink large PDFs by optimising images, fonts and objects, and compare two revisions side by side with differences highlighted.
-
 - **AI Assistant:** In the 2026 build, the AI Assistant summarises a document, answers questions about it, extracts key points and drafts new text from the open file.
-
 - **Review and collaboration:** Comments, stamps, highlighting, text boxes and sticky notes collect review feedback, and shared documents keep comments and versions in sync through the Foxit workspace.
 
-## How it works
+## What's new in 2026.2
+
+- **Edit page content directly**
+- **Forms and fillable fields**
+- **OCR for scans**
+- **Redaction and security**
+
+## How to install
 
 1. Press the download button on this page and save the Foxit PDF Editor installer from the landing page, then run it and pick a licence key or the free trial.
 2. Open a PDF with File -> Open; use the Edit tab and click a text block to change it, then adjust font, size and alignment in the Format panel.
@@ -132,6 +135,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: foxit pdf editor 2026 · foxit pdf editor 2026 free download · foxit pdf editor 2026 full version · foxit pdf editor 2026 offline installer · foxit pdf editor 2026 windows 11 · foxit pdf editor 2026 windows 10 · foxit pdf editor 2026 setup · foxit pdf editor 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
