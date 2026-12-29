@@ -32,7 +32,6 @@ The 2026 build carries Foxit's AI Assistant for summarising a long document, ans
 
 ## Features
 
-
 - **Edit page content directly:** Text, images, vector shapes, tables and page objects are edited in place with paragraph reflow, font matching, alignment and object properties, without converting the file to Word first.
 - **Forms and fillable fields:** Fill existing PDF forms, and create text fields, checkboxes, radio buttons, dropdowns, buttons and signature fields with a drag and drop designer.
 - **OCR for scans:** Recognise text in scanned pages and add a searchable text layer, keeping the original image as it is and supporting multiple languages.
@@ -127,7 +126,6 @@ Use the download button on this page — it opens the Foxit PDF Editor 2026 2026
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -135,9 +133,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_foxit-pdf-editor-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: foxit pdf editor 2026 · foxit pdf editor 2026 free download · foxit pdf editor 2026 full version · foxit pdf editor 2026 offline installer · foxit pdf editor 2026 windows 11 · foxit pdf editor 2026 windows 10 · foxit pdf editor 2026 setup · foxit pdf editor 2026 x64*
 
 ## Credits
 
